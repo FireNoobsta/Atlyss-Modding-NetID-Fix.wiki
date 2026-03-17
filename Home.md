@@ -1,0 +1,2 @@
+## Setup
+This fix assumes you have already followed [this](https://github.com/LefiloMandering/Atlyss-Modding-Map-Making/wiki/1.-How-to-import-ATLYSS-into-Unity) guide to create a Unity project for mapping.
