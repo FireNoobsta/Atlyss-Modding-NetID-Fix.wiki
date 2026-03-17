@@ -24,4 +24,4 @@ Unity should automatically compile it. Check the console for any errors. To veri
 ![Console Debug Log](https://github.com/FireNoobsta/Atlyss-Modding-NetID-Fix/blob/main/images/DebugLog.png)
 
 ## Notes: 
-With this script active, you should be able to reuse network objects from any other scene since a new scene ID is created when copied to a new scene. IMPORTANT: If you duplicate a networked object, a new scene ID is not created until you close and re-open the scene, so remember to do that before building your bundles (also save after re-opening).
+With this script active, you should be able to reuse network objects from any other scene since a new scene ID is created when copied to a new scene. Also, when copying an object from one scene to another, you won't see a console message for a new scene ID since a hash based on scene path already ensures that the IDs will be different. IMPORTANT: If you duplicate a networked object, a new scene ID is not created until you close and re-open the scene, so remember to do that before building your bundles (also save after re-opening).
