@@ -1,5 +1,5 @@
 ## Setup
-This fix assumes you have already followed [this](https://github.com/LefiloMandering/Atlyss-Modding-Map-Making/wiki/1.-How-to-import-ATLYSS-into-Unity) guide to create a Unity project for mapping. This way of decompiling the game's assemblies results in having a version of Mirror without any of the Editor utilities, so Networked objects are not automatically given valid scene IDs when you make a custom map. I copied and slightly modified the code Mirror would use to assign scene IDs to work with this specific Unity project setup. Download the script [here](https://github.com/FireNoobsta/Atlyss-Modding-NetID-Fix/blob/main/NetworkScenePostProcess.cs).
+This fix assumes you have already followed [this](https://github.com/LefiloMandering/Atlyss-Modding-Map-Making/wiki/1.-How-to-import-ATLYSS-into-Unity) guide to create a Unity project for mapping. This way of decompiling the game's assemblies results in having a version of Mirror without any of the Editor utilities, so Networked objects are not automatically given valid scene IDs when you make a custom map. I copied and slightly modified the code Mirror would use to assign scene IDs to work with this specific Unity project setup. Download the script [here](https://github.com/FireNoobsta/Atlyss-Modding-NetID-Fix/blob/main/NetworkScenePostProcess.cs) and assembly definition [here](https://github.com/FireNoobsta/Atlyss-Modding-NetID-Fix/blob/main/NetworkScenePostProcess.asmdef).
 
 ## Step 1:
 Open your Unity project. In the project window, look in your packages folder for ATLYSS and find the Mirror assembly within it.
@@ -15,9 +15,9 @@ In your assets folder, create a new folder called "Editor".
 
 ![Editor Folder Created](https://github.com/FireNoobsta/Atlyss-Modding-NetID-Fix/blob/main/images/Editor.png)
 
-Within the Editor folder, import NetworkScenePostProcess.cs.
+Within the Editor folder, import NetworkScenePostProcess.cs and also import NetworkScenePostProcess.asmdef.
 
-![Imported Script](https://github.com/FireNoobsta/Atlyss-Modding-NetID-Fix/blob/main/images/ImportScript.png)
+![Imported Script](https://github.com/FireNoobsta/Atlyss-Modding-NetID-Fix/blob/main/images/ImportScript%5BNEW%5D.png)
 
 Unity should automatically compile it. Check the console for any errors. To verify if the script is working, you can duplicate any networked object in your map, save the scene, then close and re-open the scene. Upon re-opening you should see a message in the console the looks like this.
 
